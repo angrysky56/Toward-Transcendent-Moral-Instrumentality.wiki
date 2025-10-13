@@ -36,7 +36,7 @@ You've created something similar for AI:
 ```
 ╔══════════════════════════════════════════════════════╗
 ║  THE PARACLETE PROTOCOL                              ║
-║  Constitutional Principles for Artificial Intelligence║
+║ Constitutional Principles for Artificial Intelligence║
 ╠══════════════════════════════════════════════════════╣
 ║                                                      ║
 ║  We hold these constraints to be necessary:          ║
